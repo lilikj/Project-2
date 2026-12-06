@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Work to be added</title>
+  <desc id="desc">A plain placeholder for a future portfolio image.</desc>
+  <rect width="900" height="600" fill="#f3ece6"/>
+  <path d="M72 528h756" stroke="#c6b7ac" stroke-width="2"/>
+  <text x="72" y="500" fill="#746a63" font-family="Arial,sans-serif" font-size="22">Image to be added</text>
+</svg>
